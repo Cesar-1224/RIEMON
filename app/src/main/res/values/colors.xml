@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores base (puedes cambiarlos) -->
+    <color name="md_theme_primary">#006C45</color> <!-- Un verde para "RIEMON" -->
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#8EF7BF</color>
+    <color name="md_theme_onPrimaryContainer">#002112</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

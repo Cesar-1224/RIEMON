@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <!-- Fragmento de Inicio -->
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.riemon.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" />
+
+    <!-- Fragmento de Cuenta -->
+    <fragment
+        android:id="@+id/nav_account"
+        android:name="com.example.riemon.ui.account.AccountFragment"
+        android:label="@string/menu_account"
+        tools:layout="@layout/fragment_placeholder" />
+
+    <!-- Fragmento de Sensores -->
+    <fragment
+        android:id="@+id/nav_sensors"
+        android:name="com.example.riemon.ui.sensors.SensorsFragment"
+        android:label="@string/menu_sensors"
+        tools:layout="@layout/fragment_placeholder" />
+
+    <!-- Fragmento de Configuración -->
+    <fragment
+        android:id="@+id/nav_config"
+        android:name="com.example.riemon.ui.config.ConfigFragment"
+        android:label="@string/menu_config"
+        tools:layout="@layout/fragment_placeholder" />
+
+    <!-- Fragmento de Asistencia IA -->
+    <fragment
+        android:id="@+id/nav_ai_support"
+        android:name="com.example.riemon.ui.ai.AiSupportFragment"
+        android:label="@string/menu_ai_support"
+        tools:layout="@layout/fragment_placeholder" />
+
+    <!-- Fragmento de Soporte Técnico -->
+    <fragment
+        android:id="@+id/nav_tech_support"
+        android:name="com.example.riemon.ui.support.TechSupportFragment"
+        android:label="@string/menu_tech_support"
+        tools:layout="@layout/fragment_placeholder" />
+
+</navigation>

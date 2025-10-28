@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema base de la aplicación. Minimalista. -->
+    <style name="Theme.RIEMON" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Color primario (para la barra superior "RIEMON") -->
+        <item name="colorPrimary">@color/md_theme_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/md_theme_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_onPrimaryContainer</item>
+
+        <!-- Estilo para los campos de texto -->
+        <item name="textInputStyle">@style/Widget.Material3.TextInputLayout.OutlinedBox</item>
+    </style>
+
+    <!-- Estilo para las pantallas de Login/Registro sin barra de acción -->
+    <style name="Theme.RIEMON.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Estilo para la barra superior (AppBar) -->
+    <style name="Theme.RIEMON.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+    <!-- Estilo para el popup del menú (Toolbar) -->
+    <style name="Theme.RIEMON.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+</resources>
